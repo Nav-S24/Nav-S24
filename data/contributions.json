@@ -1,13 +1,13 @@
 {
   "username": "Nav-S24",
-  "generated_at": "2026-12-26T12:53:16Z",
+  "generated_at": "2026-12-27T13:04:04Z",
   "range": {
-    "start": "2025-12-21",
-    "end": "2026-12-26"
+    "start": "2025-12-28",
+    "end": "2026-12-27"
   },
-  "total_contributions": 107,
-  "active_days": 28,
-  "avg_per_active_day": 3.8,
+  "total_contributions": 101,
+  "active_days": 26,
+  "avg_per_active_day": 3.9,
   "current_streak": {
     "length": 0,
     "start": null,
@@ -25,7 +25,7 @@
   "monthly": [
     {
       "month": "2025-12",
-      "total": 6
+      "total": 0
     },
     {
       "month": "2026-01",
@@ -77,34 +77,6 @@
     }
   ],
   "days": [
-    {
-      "date": "2025-12-21",
-      "count": 0
-    },
-    {
-      "date": "2025-12-22",
-      "count": 0
-    },
-    {
-      "date": "2025-12-23",
-      "count": 0
-    },
-    {
-      "date": "2025-12-24",
-      "count": 3
-    },
-    {
-      "date": "2025-12-25",
-      "count": 3
-    },
-    {
-      "date": "2025-12-26",
-      "count": 0
-    },
-    {
-      "date": "2025-12-27",
-      "count": 0
-    },
     {
       "date": "2025-12-28",
       "count": 0
@@ -1559,6 +1531,10 @@
     },
     {
       "date": "2026-12-26",
+      "count": 0
+    },
+    {
+      "date": "2026-12-27",
       "count": 0
     }
   ]
